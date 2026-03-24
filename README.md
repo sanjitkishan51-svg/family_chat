@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Family Chat
 
 A simple Flask-based family chat application.
@@ -25,3 +26,7 @@ A simple Flask-based family chat application.
 
 - Ensure Flask is installed correctly.
 - Check that the templates folder is in the same directory as app.py.
+=======
+# family_chat
+Private family chat built with Flask.
+>>>>>>> b3be18ff706d4c8aceb83cc55d2a7420d8578189
